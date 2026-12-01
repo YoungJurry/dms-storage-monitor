@@ -2,6 +2,7 @@ import QtQuick
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "./services" as Services
 
 PluginComponent {
@@ -37,7 +38,7 @@ PluginComponent {
                 height: Theme.iconSize - 4
                 anchors.verticalCenter: parent.verticalCenter
 
-                DankIcon {
+                DIcon {
                     anchors.centerIn: parent
                     name: "storage"
                     size: Theme.iconSize - 5
@@ -59,7 +60,7 @@ PluginComponent {
         Column {
             spacing: 1
 
-            DankIcon {
+            DIcon {
                 anchors.horizontalCenter: parent.horizontalCenter
                 name: "storage"
                 size: Theme.iconSize - 5
